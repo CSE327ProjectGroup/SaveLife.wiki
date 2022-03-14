@@ -1,21 +1,24 @@
-**Date/ Location:** 14-March-2022 at 4:20 PM 
+**Date/ Location:** 14-March-2022 at 4:20 PM in SAC310
 
 
 
 **Information Updates/Reminders**
-==================================
+
+*==============================*
 * The next 6-8 weeks, we are going to work on a project.
 * Everyone should be able to use git, Github wikis, Trello, Slack.
 
 **Decisions Needed**
-===================
+
+*=================*
 * Decision about the programming language that the team will use
 in the project.
 * Decision about the frameworks (for implementation purposes) that
 the team will use in the project.
 
-General Items
-=============
+**General Items**
+
+*==============*
 * Need a Trello board created for this project and team. Actions
 and other details will be posted there. Columns used need to be
 decided. Someone needs to create and invite other team members.
