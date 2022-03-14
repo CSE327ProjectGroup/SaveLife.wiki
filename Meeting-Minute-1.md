@@ -15,7 +15,10 @@
 **Actions**
 ===============
 
-* Check Coding standards and come up with at least two of them
+* Check Coding standards and come up with at least two standards.
 * Check Documentation tools for source code level documentation and come up with at least one tool.
 
-||Actions|| Allocated Team Member(s) || Deadline||
+|Actions| Allocated Team Member(s)| Deadline|
+|-------|-------------------------|---------|
+|Coding standards| ST, NN, SN|15/03/2022|
+|Documentation Tool| AR, AF|15/03/2022|
