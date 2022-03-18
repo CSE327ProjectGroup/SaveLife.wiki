@@ -20,5 +20,5 @@
 
 |Actions| Allocated Team Member(s)| Deadline|
 |-------|-------------------------|---------|
-|Coding standards| ST, NN, SN|15/03/2022|
-|Documentation Tool| AR, AF|15/03/2022|
+|Coding standards| ST, NN, AR|15/03/2022|
+|Documentation Tool| SN, AF|15/03/2022|
