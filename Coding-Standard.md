@@ -9,6 +9,9 @@ The import should be in a particular sequence. At first, the standard libraries,
 
 There should be two blank lines surrounding classes and top-level functions. The methods inside of the class should be surrounded by a single blank line only. The preferred method of indentation is spaces, the 4 spaces indentation is accepted and accurate, but still, most people prefer tab indentation. Please keep in mind not to mix both spaces and tabs for indentation.
 
+![Example:](<img width="935" alt="2022-03-18 (4)" src="https://user-images.githubusercontent.com/94125079/159066818-feaef3af-8bfd-4efb-8645-d579f2bd89ac.png">)
+
+
 
 
 **b. The length of the Line and the Line Breaks**
