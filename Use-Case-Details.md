@@ -55,15 +55,15 @@ inputs, otherwise don’t show failure message.
 **Actor(s):** Donor
 
 **Description:**
-1.	Selects the Donate button.
-2.	Choose between three options, “Live Donation”, “After Death Donation”, “Money Donation”.
-3.	Input all required information in case of “Live Donation” and “After Death Donation”
-4.	Check all information and verify.
-5.	Store all information in the database.
-6.	Redirect to the payment gateway in case of money donation.
-7.	Choose any payment options from “Bank Transfer”, “Card payment”, “Mobile Banking”, “Cash”.
-8.	Check Payment related info and verify.
-
+1.	Select the Donate button.
+2.	Choose between four options, “Live Donation”, “After Death Donation”, “Money Donation”, "View Patient List".
+3. Select "View patient list" to view the details of patients who need organs.
+4.	Input all required information in case of “Live Donation” and “After Death Donation”
+5.	Check all information and verify.
+6.	Store all information in the database.
+7.	Redirect to the payment gateway in case of money donation.
+8.	Choose any payment options from “Bank Transfer”, “Card payment”, “Mobile Banking”, “Cash”.
+9.	Check Payment related info and verify.
 
 
 **Exception:**
@@ -198,3 +198,66 @@ inputs, otherwise don’t show failure message.
 successfully.
 2. Unsuccessful – Stay on the same page
 3. Exception – Stay on the same page if possible.
+
+# Use case Name: Fundraising 
+
+**Actor(s):** patient 
+
+**Description:**
+ 
+1. Upload valid documents, treatment expense records, bank 
+statements. 
+2. Check all the uploaded information and verify.
+3. Store all the information in the database. 
+4. Request for fundraising after providing all required information. 
+
+**Exception:** 
+1. Required page not found.
+2. File format unsupported.
+3. Runtime Error.
+4. Invalid information.
+
+**Pre-condition:** 
+1. Log into the system.
+2. URL of “Fundraising” hyperlink page.
+3. Internet connectivity.
+
+**Post-condition:** 
+1. Successful: Fundraising request successfully submitted.
+2. Unsuccessful: Stay on the same page, “Invalid information” showing 
+failure message.
+3. Exception: Stay on the same page if possible
+
+# Use case Name: payment
+
+**Actor(s):** Patient, Donor, Volunteer.
+
+**Description:**
+ 
+1. Select the payment option among Bank transfer, mobile banking, 
+card payment, and cash. 
+2. Provide the valid bank account details(bank transfer), mobile 
+banking details(mobile banking), visa or credit card details(card 
+payment), address(if cash).
+3. Provide the correct OTP code(mobile banking) and security 
+code(card payment).
+4. Provide the patient ID. 
+5. Check all the details information and verify.
+6. Store all the information in the database.
+
+**Exception:**
+1. Required page not found.
+2. Payment gateway error.
+3. Running time error.
+4. Invalid Information.
+
+**Pre-condition:** 
+1. Log into the system.
+2. URL of “Payment” hyperlink page.
+3. Internet connectivity.
+
+**Post-condition:** 
+1. Successful:  Successfully payment done.
+2. Unsuccessful: Stay on the same page, “payment Unsuccessful”   
+showing failure message. 
+3. Exception: Stay on the same page if possible.
