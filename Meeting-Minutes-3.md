@@ -11,7 +11,7 @@
 
 
 # Actions
-* Complete writing the Codes of all features with proper documentation and coding standards.
+* Complete writing the codes of all features with proper documentation and coding standards.
   
 
 |Actions|Allocated Team Member(s)|Deadline|
