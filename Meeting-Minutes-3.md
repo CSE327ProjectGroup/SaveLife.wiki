@@ -1,10 +1,10 @@
-**Date/Location:** 17-March-2022, Meet For Slack
+**Date/Location:** 13-April-2022, Google Meet 
 
 **Attendees:** Abdur Rahman Fahad (AR), Md. Ahanaf Islam (AF), Nazme AL Nahian (NN), Sanjida Tabassum (ST), Syeda Nowshin Tabassum (SN)
 
-**Start Time:** 3:30 PM
+**Start Time:** 10:15 PM
 
-**End Time:** 4:05 PM
+**End Time:** 10:30 PM
 
 # Decisions
 * "Pytest" is selected as a unit testing tool for the project.
