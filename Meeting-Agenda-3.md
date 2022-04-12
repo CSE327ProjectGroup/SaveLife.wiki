@@ -6,7 +6,6 @@
 ==============================
 
 * This week, we are going to start building our web-based software application.
-* Everyone should be able to use git, Github wikis, Trello, Slack.
 
 **Decisions Needed**
 =================
