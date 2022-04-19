@@ -212,7 +212,9 @@ an account and login to the system.
 **Confirmation/Acceptance:**
 
 * Users must provide a valid email address.
-* Users must verify their email address
+* Users must verify their email address.
+* Users must give the all relevant information. 
+* Users must fill up all the given fields.
 * Users must choose a strong password (At Least one uppercase letter, one symbol
 & one number, minimum length of the password is 8 characters )
 * Users must identify themselves as donor, patient, or volunteer.
@@ -231,13 +233,13 @@ login by users.
 months or more) or login request from a different location.
 * Users will see different interfaces and information as per their role (Patient /Donor
 /Volunteer
-
+* User can reset password by providing their valid NID number.
 3. As a user I want to search for specific organs so that I can be aware of the availability of
 that organ.
 
 
 **Confirmation/Acceptance:**
-
+* Users will be able to see the available organs. 
 * Users will be able to see the required details of the donor.
 * Users will see a “No results Found” message if the search keyword does not
 match with any records of the database.
@@ -257,16 +259,12 @@ secured and hassle-free way.
 
 **Confirmation/Acceptance:**
 
-* Users will be able to pay through bank transfer, mobile banking, Visa, and a Credit
-card or Cash.
-* Users must provide Visa or Credit card details (card payment), bank account
-details (bank transfer), mobile banking details (mobile banking), or address (if
+* Users will be able to pay through paypal or Cash.
+* Users must provide paypal account details or address (if
 cash).
-* Users must provide the correct OTP code (mobile banking) or security code (card
-payment) for a successful payment.
+* Users must provide the correct paypal account details for a successful payment.
 * Users must provide a patient ID to donate money for the needy ones.
-* Users will see “Invalid OTP” or “Invalid security code” or “Invalid card
-information” messages for providing wrong information.
+* Users will see “Invalid Account Information” messages for providing wrong information.
 
 6. As a user I want to raise funds so that I can bear the expenses of my treatment.
 
@@ -275,6 +273,7 @@ information” messages for providing wrong information.
 * Users can make a fundraising request.
 * Users must provide valid documents containing treatment expense records.
 * Users must provide bank account details and bank statements.
+* Users must Provide the valid file format. 
 
 7. As a user I want to volunteer so that I can collect donation money for needy patients and
 help in other relevant works.
@@ -292,6 +291,7 @@ do my transplantation.
 
 * Users will be able to see the information of the hospitals where transplants take
 place.
+* Users can see the hospitals details and get the hospitals website link.
 * Users can see the doctors' profiles who perform the transplantation.
 * Users can see the estimated treatment cost depending on the organ.
 
@@ -306,6 +306,7 @@ specific patient, they want to donate).
 * Users must provide their medical records and medical certificate of good health.
 * Users can provide a written agreement mentioning that no money will be
 exchanged for their donated organs.
+* User must provide his/her signature according to his/her NID Card.
 
 10. As a user I want to request for an organ so that I can get the organ that is not available
 right now.
@@ -313,6 +314,8 @@ right now.
 **Confirmation/Acceptance:**
 
 * Users can make a request for an unavailable organ.
+* User must provide his/her relevant information for request his/her organ.
+* User must provide his/her valid medical documents.
 * Users will get notified when their requested organ becomes available again.
 
 ## 3.2 Non-Functional Requirements
