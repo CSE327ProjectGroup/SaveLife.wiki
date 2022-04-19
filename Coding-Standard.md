@@ -11,7 +11,8 @@ There should be two blank lines surrounding classes and top-level functions. The
 
 **For Example:**
 
-![](https://user-images.githubusercontent.com/94125079/159072402-ffc40314-e35c-4c6a-8c71-f272f240366b.png)
+<img width="491" alt="Example1" src="https://user-images.githubusercontent.com/94125079/164046687-07144100-d537-43af-95b5-b53f348e28c8.png">
+
 
 
 
@@ -22,7 +23,8 @@ The length of the line should not be greater than 79 characters. In the case of 
 
 **For Example:**
 
-![](https://user-images.githubusercontent.com/94125079/159069799-50bcefdd-1276-48b4-bad9-b8c384372955.png)
+<img width="543" alt="Example2" src="https://user-images.githubusercontent.com/94125079/164046765-156fe9d7-d457-47d1-b058-cd041bfdc867.png">
+
 
 **2. Whitespaces, Trailing Commas, and String Quotes:**
 
@@ -30,7 +32,8 @@ One should avoid extra white spaces, there must be a single white space around b
 
 **For Example:**
 
-![](https://user-images.githubusercontent.com/94125079/159070172-0d5b085e-90c3-4add-9b15-acda7d56dff1.png)
+<img width="514" alt="Example3" src="https://user-images.githubusercontent.com/94125079/164046831-f1e66d19-3af2-4c00-96d6-0f88440a514a.png">
+
 
 
 
@@ -40,5 +43,6 @@ Use grammatically correct variable names, the class name should start with an up
 
 **For Example:**
 
-![](https://user-images.githubusercontent.com/94125079/159071281-a71100ba-07d7-4f73-847a-d9b0fc9f8218.png)
+<img width="554" alt="Example4" src="https://user-images.githubusercontent.com/94125079/164047004-52240ccb-257c-4e11-9fb9-f1846df05c62.png">
+
 
