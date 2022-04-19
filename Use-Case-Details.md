@@ -55,15 +55,16 @@ inputs, otherwise don’t show failure message.
 **Actor(s):** Donor
 
 **Description:**
-1.	Select the Donate button.
-2.	Choose between four options, “Live Donation”, “After Death Donation”, “Money Donation”, "View Patient List".
-3. Select "View patient list" to view the details of patients who need organs.
-4.	Input all required information in case of “Live Donation” and “After Death Donation”
-5.	Check all information and verify.
-6.	Store all information in the database.
-7.	Redirect to the payment gateway in case of money donation.
-8.	Choose any payment options from “Bank Transfer”, “Card payment”, “Mobile Banking”, “Cash”.
-9.	Check Payment related info and verify.
+1. Select the Donate button. 
+2. Choose between three options, “Live Donation”, “After Death Donation”, “Money 
+Donation”. 
+3. Input all required information in case of “Live Donation” and “After Death 
+Donation” 
+4. Check all information and verify. 
+5. Store all information in the database. 
+6. Redirect to the payment gateway in case of money donation. 
+7. Choose any payment options from “Cash Payment” and “Paypal”. 
+8. Check Payment related info and verify.
 
 
 **Exception:**
